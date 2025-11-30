@@ -1,0 +1,366 @@
+In file included from ./_deps/googletest-src/googletest/include/gtest/gtest-printers.h:122,
+                 from ./_deps/googletest-src/googletest/include/gtest/gtest-matchers.h:49,
+                 from ./_deps/googletest-src/googletest/include/gtest/internal/gtest-death-test-internal.h:47,
+                 from ./_deps/googletest-src/googletest/include/gtest/gtest-death-test.h:43,
+                 from ./_deps/googletest-src/googletest/include/gtest/gtest.h:65,
+                 from /home/demetrio/MyCodesZZZZZ/OOP_Labs/Lab6/tests/test.cpp:1:
+/home/demetrio/MyCodesZZZZZ/OOP_Labs/Lab6/tests/test.cpp:147:6: error: redefinition of ‘class CreatorTest_KnightCreator_Test’
+  147 | TEST(CreatorTest, KnightCreator) {
+      |      ^~~~~~~~~~~
+./_deps/googletest-src/googletest/include/gtest/internal/gtest-internal.h:1518:3: note: in definition of macro ‘GTEST_TEST_CLASS_NAME_’
+ 1518 |   test_suite_name##_##test_name##_Test
+      |   ^~~~~~~~~~~~~~~
+./_deps/googletest-src/googletest/include/gtest/gtest.h:2170:3: note: in expansion of macro ‘GTEST_TEST_’
+ 2170 |   GTEST_TEST_(test_suite_name, test_name, ::testing::Test, \
+      |   ^~~~~~~~~~~
+./_deps/googletest-src/googletest/include/gtest/gtest.h:2176:42: note: in expansion of macro ‘GTEST_TEST’
+ 2176 | #define TEST(test_suite_name, test_name) GTEST_TEST(test_suite_name, test_name)
+      |                                          ^~~~~~~~~~
+/home/demetrio/MyCodesZZZZZ/OOP_Labs/Lab6/tests/test.cpp:147:1: note: in expansion of macro ‘TEST’
+  147 | TEST(CreatorTest, KnightCreator) {
+      | ^~~~
+/home/demetrio/MyCodesZZZZZ/OOP_Labs/Lab6/tests/test.cpp:111:6: note: previous definition of ‘class CreatorTest_KnightCreator_Test’
+  111 | TEST(CreatorTest, KnightCreator) {
+      |      ^~~~~~~~~~~
+./_deps/googletest-src/googletest/include/gtest/internal/gtest-internal.h:1518:3: note: in definition of macro ‘GTEST_TEST_CLASS_NAME_’
+ 1518 |   test_suite_name##_##test_name##_Test
+      |   ^~~~~~~~~~~~~~~
+./_deps/googletest-src/googletest/include/gtest/gtest.h:2170:3: note: in expansion of macro ‘GTEST_TEST_’
+ 2170 |   GTEST_TEST_(test_suite_name, test_name, ::testing::Test, \
+      |   ^~~~~~~~~~~
+./_deps/googletest-src/googletest/include/gtest/gtest.h:2176:42: note: in expansion of macro ‘GTEST_TEST’
+ 2176 | #define TEST(test_suite_name, test_name) GTEST_TEST(test_suite_name, test_name)
+      |                                          ^~~~~~~~~~
+/home/demetrio/MyCodesZZZZZ/OOP_Labs/Lab6/tests/test.cpp:111:1: note: in expansion of macro ‘TEST’
+  111 | TEST(CreatorTest, KnightCreator) {
+      | ^~~~
+/home/demetrio/MyCodesZZZZZ/OOP_Labs/Lab6/tests/test.cpp:147:6: error: redefinition of ‘testing::TestInfo* const CreatorTest_KnightCreator_Test::test_info_’
+  147 | TEST(CreatorTest, KnightCreator) {
+      |      ^~~~~~~~~~~
+./_deps/googletest-src/googletest/include/gtest/internal/gtest-internal.h:1518:3: note: in definition of macro ‘GTEST_TEST_CLASS_NAME_’
+ 1518 |   test_suite_name##_##test_name##_Test
+      |   ^~~~~~~~~~~~~~~
+./_deps/googletest-src/googletest/include/gtest/gtest.h:2170:3: note: in expansion of macro ‘GTEST_TEST_’
+ 2170 |   GTEST_TEST_(test_suite_name, test_name, ::testing::Test, \
+      |   ^~~~~~~~~~~
+./_deps/googletest-src/googletest/include/gtest/gtest.h:2176:42: note: in expansion of macro ‘GTEST_TEST’
+ 2176 | #define TEST(test_suite_name, test_name) GTEST_TEST(test_suite_name, test_name)
+      |                                          ^~~~~~~~~~
+/home/demetrio/MyCodesZZZZZ/OOP_Labs/Lab6/tests/test.cpp:147:1: note: in expansion of macro ‘TEST’
+  147 | TEST(CreatorTest, KnightCreator) {
+      | ^~~~
+/home/demetrio/MyCodesZZZZZ/OOP_Labs/Lab6/tests/test.cpp:111:6: note: ‘testing::TestInfo* const CreatorTest_KnightCreator_Test::test_info_’ previously declared here
+  111 | TEST(CreatorTest, KnightCreator) {
+      |      ^~~~~~~~~~~
+./_deps/googletest-src/googletest/include/gtest/internal/gtest-internal.h:1518:3: note: in definition of macro ‘GTEST_TEST_CLASS_NAME_’
+ 1518 |   test_suite_name##_##test_name##_Test
+      |   ^~~~~~~~~~~~~~~
+./_deps/googletest-src/googletest/include/gtest/gtest.h:2170:3: note: in expansion of macro ‘GTEST_TEST_’
+ 2170 |   GTEST_TEST_(test_suite_name, test_name, ::testing::Test, \
+      |   ^~~~~~~~~~~
+./_deps/googletest-src/googletest/include/gtest/gtest.h:2176:42: note: in expansion of macro ‘GTEST_TEST’
+ 2176 | #define TEST(test_suite_name, test_name) GTEST_TEST(test_suite_name, test_name)
+      |                                          ^~~~~~~~~~
+/home/demetrio/MyCodesZZZZZ/OOP_Labs/Lab6/tests/test.cpp:111:1: note: in expansion of macro ‘TEST’
+  111 | TEST(CreatorTest, KnightCreator) {
+      | ^~~~
+/home/demetrio/MyCodesZZZZZ/OOP_Labs/Lab6/tests/test.cpp:147:6: error: redefinition of ‘void CreatorTest_KnightCreator_Test::TestBody()’
+  147 | TEST(CreatorTest, KnightCreator) {
+      |      ^~~~~~~~~~~
+./_deps/googletest-src/googletest/include/gtest/internal/gtest-internal.h:1518:3: note: in definition of macro ‘GTEST_TEST_CLASS_NAME_’
+ 1518 |   test_suite_name##_##test_name##_Test
+      |   ^~~~~~~~~~~~~~~
+./_deps/googletest-src/googletest/include/gtest/gtest.h:2170:3: note: in expansion of macro ‘GTEST_TEST_’
+ 2170 |   GTEST_TEST_(test_suite_name, test_name, ::testing::Test, \
+      |   ^~~~~~~~~~~
+./_deps/googletest-src/googletest/include/gtest/gtest.h:2176:42: note: in expansion of macro ‘GTEST_TEST’
+ 2176 | #define TEST(test_suite_name, test_name) GTEST_TEST(test_suite_name, test_name)
+      |                                          ^~~~~~~~~~
+/home/demetrio/MyCodesZZZZZ/OOP_Labs/Lab6/tests/test.cpp:147:1: note: in expansion of macro ‘TEST’
+  147 | TEST(CreatorTest, KnightCreator) {
+      | ^~~~
+/home/demetrio/MyCodesZZZZZ/OOP_Labs/Lab6/tests/test.cpp:111:6: note: ‘virtual void CreatorTest_KnightCreator_Test::TestBody()’ previously defined here
+  111 | TEST(CreatorTest, KnightCreator) {
+      |      ^~~~~~~~~~~
+./_deps/googletest-src/googletest/include/gtest/internal/gtest-internal.h:1518:3: note: in definition of macro ‘GTEST_TEST_CLASS_NAME_’
+ 1518 |   test_suite_name##_##test_name##_Test
+      |   ^~~~~~~~~~~~~~~
+./_deps/googletest-src/googletest/include/gtest/gtest.h:2170:3: note: in expansion of macro ‘GTEST_TEST_’
+ 2170 |   GTEST_TEST_(test_suite_name, test_name, ::testing::Test, \
+      |   ^~~~~~~~~~~
+./_deps/googletest-src/googletest/include/gtest/gtest.h:2176:42: note: in expansion of macro ‘GTEST_TEST’
+ 2176 | #define TEST(test_suite_name, test_name) GTEST_TEST(test_suite_name, test_name)
+      |                                          ^~~~~~~~~~
+/home/demetrio/MyCodesZZZZZ/OOP_Labs/Lab6/tests/test.cpp:111:1: note: in expansion of macro ‘TEST’
+  111 | TEST(CreatorTest, KnightCreator) {
+      | ^~~~
+/home/demetrio/MyCodesZZZZZ/OOP_Labs/Lab6/tests/test.cpp:156:6: error: redefinition of ‘class CreatorTest_DragonCreator_Test’
+  156 | TEST(CreatorTest, DragonCreator) {
+      |      ^~~~~~~~~~~
+./_deps/googletest-src/googletest/include/gtest/internal/gtest-internal.h:1518:3: note: in definition of macro ‘GTEST_TEST_CLASS_NAME_’
+ 1518 |   test_suite_name##_##test_name##_Test
+      |   ^~~~~~~~~~~~~~~
+./_deps/googletest-src/googletest/include/gtest/gtest.h:2170:3: note: in expansion of macro ‘GTEST_TEST_’
+ 2170 |   GTEST_TEST_(test_suite_name, test_name, ::testing::Test, \
+      |   ^~~~~~~~~~~
+./_deps/googletest-src/googletest/include/gtest/gtest.h:2176:42: note: in expansion of macro ‘GTEST_TEST’
+ 2176 | #define TEST(test_suite_name, test_name) GTEST_TEST(test_suite_name, test_name)
+      |                                          ^~~~~~~~~~
+/home/demetrio/MyCodesZZZZZ/OOP_Labs/Lab6/tests/test.cpp:156:1: note: in expansion of macro ‘TEST’
+  156 | TEST(CreatorTest, DragonCreator) {
+      | ^~~~
+/home/demetrio/MyCodesZZZZZ/OOP_Labs/Lab6/tests/test.cpp:120:6: note: previous definition of ‘class CreatorTest_DragonCreator_Test’
+  120 | TEST(CreatorTest, DragonCreator) {
+      |      ^~~~~~~~~~~
+./_deps/googletest-src/googletest/include/gtest/internal/gtest-internal.h:1518:3: note: in definition of macro ‘GTEST_TEST_CLASS_NAME_’
+ 1518 |   test_suite_name##_##test_name##_Test
+      |   ^~~~~~~~~~~~~~~
+./_deps/googletest-src/googletest/include/gtest/gtest.h:2170:3: note: in expansion of macro ‘GTEST_TEST_’
+ 2170 |   GTEST_TEST_(test_suite_name, test_name, ::testing::Test, \
+      |   ^~~~~~~~~~~
+./_deps/googletest-src/googletest/include/gtest/gtest.h:2176:42: note: in expansion of macro ‘GTEST_TEST’
+ 2176 | #define TEST(test_suite_name, test_name) GTEST_TEST(test_suite_name, test_name)
+      |                                          ^~~~~~~~~~
+/home/demetrio/MyCodesZZZZZ/OOP_Labs/Lab6/tests/test.cpp:120:1: note: in expansion of macro ‘TEST’
+  120 | TEST(CreatorTest, DragonCreator) {
+      | ^~~~
+/home/demetrio/MyCodesZZZZZ/OOP_Labs/Lab6/tests/test.cpp:156:6: error: redefinition of ‘testing::TestInfo* const CreatorTest_DragonCreator_Test::test_info_’
+  156 | TEST(CreatorTest, DragonCreator) {
+      |      ^~~~~~~~~~~
+./_deps/googletest-src/googletest/include/gtest/internal/gtest-internal.h:1518:3: note: in definition of macro ‘GTEST_TEST_CLASS_NAME_’
+ 1518 |   test_suite_name##_##test_name##_Test
+      |   ^~~~~~~~~~~~~~~
+./_deps/googletest-src/googletest/include/gtest/gtest.h:2170:3: note: in expansion of macro ‘GTEST_TEST_’
+ 2170 |   GTEST_TEST_(test_suite_name, test_name, ::testing::Test, \
+      |   ^~~~~~~~~~~
+./_deps/googletest-src/googletest/include/gtest/gtest.h:2176:42: note: in expansion of macro ‘GTEST_TEST’
+ 2176 | #define TEST(test_suite_name, test_name) GTEST_TEST(test_suite_name, test_name)
+      |                                          ^~~~~~~~~~
+/home/demetrio/MyCodesZZZZZ/OOP_Labs/Lab6/tests/test.cpp:156:1: note: in expansion of macro ‘TEST’
+  156 | TEST(CreatorTest, DragonCreator) {
+      | ^~~~
+/home/demetrio/MyCodesZZZZZ/OOP_Labs/Lab6/tests/test.cpp:120:6: note: ‘testing::TestInfo* const CreatorTest_DragonCreator_Test::test_info_’ previously declared here
+  120 | TEST(CreatorTest, DragonCreator) {
+      |      ^~~~~~~~~~~
+./_deps/googletest-src/googletest/include/gtest/internal/gtest-internal.h:1518:3: note: in definition of macro ‘GTEST_TEST_CLASS_NAME_’
+ 1518 |   test_suite_name##_##test_name##_Test
+      |   ^~~~~~~~~~~~~~~
+./_deps/googletest-src/googletest/include/gtest/gtest.h:2170:3: note: in expansion of macro ‘GTEST_TEST_’
+ 2170 |   GTEST_TEST_(test_suite_name, test_name, ::testing::Test, \
+      |   ^~~~~~~~~~~
+./_deps/googletest-src/googletest/include/gtest/gtest.h:2176:42: note: in expansion of macro ‘GTEST_TEST’
+ 2176 | #define TEST(test_suite_name, test_name) GTEST_TEST(test_suite_name, test_name)
+      |                                          ^~~~~~~~~~
+/home/demetrio/MyCodesZZZZZ/OOP_Labs/Lab6/tests/test.cpp:120:1: note: in expansion of macro ‘TEST’
+  120 | TEST(CreatorTest, DragonCreator) {
+      | ^~~~
+/home/demetrio/MyCodesZZZZZ/OOP_Labs/Lab6/tests/test.cpp:156:6: error: redefinition of ‘void CreatorTest_DragonCreator_Test::TestBody()’
+  156 | TEST(CreatorTest, DragonCreator) {
+      |      ^~~~~~~~~~~
+./_deps/googletest-src/googletest/include/gtest/internal/gtest-internal.h:1518:3: note: in definition of macro ‘GTEST_TEST_CLASS_NAME_’
+ 1518 |   test_suite_name##_##test_name##_Test
+      |   ^~~~~~~~~~~~~~~
+./_deps/googletest-src/googletest/include/gtest/gtest.h:2170:3: note: in expansion of macro ‘GTEST_TEST_’
+ 2170 |   GTEST_TEST_(test_suite_name, test_name, ::testing::Test, \
+      |   ^~~~~~~~~~~
+./_deps/googletest-src/googletest/include/gtest/gtest.h:2176:42: note: in expansion of macro ‘GTEST_TEST’
+ 2176 | #define TEST(test_suite_name, test_name) GTEST_TEST(test_suite_name, test_name)
+      |                                          ^~~~~~~~~~
+/home/demetrio/MyCodesZZZZZ/OOP_Labs/Lab6/tests/test.cpp:156:1: note: in expansion of macro ‘TEST’
+  156 | TEST(CreatorTest, DragonCreator) {
+      | ^~~~
+/home/demetrio/MyCodesZZZZZ/OOP_Labs/Lab6/tests/test.cpp:120:6: note: ‘virtual void CreatorTest_DragonCreator_Test::TestBody()’ previously defined here
+  120 | TEST(CreatorTest, DragonCreator) {
+      |      ^~~~~~~~~~~
+./_deps/googletest-src/googletest/include/gtest/internal/gtest-internal.h:1518:3: note: in definition of macro ‘GTEST_TEST_CLASS_NAME_’
+ 1518 |   test_suite_name##_##test_name##_Test
+      |   ^~~~~~~~~~~~~~~
+./_deps/googletest-src/googletest/include/gtest/gtest.h:2170:3: note: in expansion of macro ‘GTEST_TEST_’
+ 2170 |   GTEST_TEST_(test_suite_name, test_name, ::testing::Test, \
+      |   ^~~~~~~~~~~
+./_deps/googletest-src/googletest/include/gtest/gtest.h:2176:42: note: in expansion of macro ‘GTEST_TEST’
+ 2176 | #define TEST(test_suite_name, test_name) GTEST_TEST(test_suite_name, test_name)
+      |                                          ^~~~~~~~~~
+/home/demetrio/MyCodesZZZZZ/OOP_Labs/Lab6/tests/test.cpp:120:1: note: in expansion of macro ‘TEST’
+  120 | TEST(CreatorTest, DragonCreator) {
+      | ^~~~
+/home/demetrio/MyCodesZZZZZ/OOP_Labs/Lab6/tests/test.cpp:165:6: error: redefinition of ‘class CreatorTest_ElfCreator_Test’
+  165 | TEST(CreatorTest, ElfCreator) {
+      |      ^~~~~~~~~~~
+./_deps/googletest-src/googletest/include/gtest/internal/gtest-internal.h:1518:3: note: in definition of macro ‘GTEST_TEST_CLASS_NAME_’
+ 1518 |   test_suite_name##_##test_name##_Test
+      |   ^~~~~~~~~~~~~~~
+./_deps/googletest-src/googletest/include/gtest/gtest.h:2170:3: note: in expansion of macro ‘GTEST_TEST_’
+ 2170 |   GTEST_TEST_(test_suite_name, test_name, ::testing::Test, \
+      |   ^~~~~~~~~~~
+./_deps/googletest-src/googletest/include/gtest/gtest.h:2176:42: note: in expansion of macro ‘GTEST_TEST’
+ 2176 | #define TEST(test_suite_name, test_name) GTEST_TEST(test_suite_name, test_name)
+      |                                          ^~~~~~~~~~
+/home/demetrio/MyCodesZZZZZ/OOP_Labs/Lab6/tests/test.cpp:165:1: note: in expansion of macro ‘TEST’
+  165 | TEST(CreatorTest, ElfCreator) {
+      | ^~~~
+/home/demetrio/MyCodesZZZZZ/OOP_Labs/Lab6/tests/test.cpp:129:6: note: previous definition of ‘class CreatorTest_ElfCreator_Test’
+  129 | TEST(CreatorTest, ElfCreator) {
+      |      ^~~~~~~~~~~
+./_deps/googletest-src/googletest/include/gtest/internal/gtest-internal.h:1518:3: note: in definition of macro ‘GTEST_TEST_CLASS_NAME_’
+ 1518 |   test_suite_name##_##test_name##_Test
+      |   ^~~~~~~~~~~~~~~
+./_deps/googletest-src/googletest/include/gtest/gtest.h:2170:3: note: in expansion of macro ‘GTEST_TEST_’
+ 2170 |   GTEST_TEST_(test_suite_name, test_name, ::testing::Test, \
+      |   ^~~~~~~~~~~
+./_deps/googletest-src/googletest/include/gtest/gtest.h:2176:42: note: in expansion of macro ‘GTEST_TEST’
+ 2176 | #define TEST(test_suite_name, test_name) GTEST_TEST(test_suite_name, test_name)
+      |                                          ^~~~~~~~~~
+/home/demetrio/MyCodesZZZZZ/OOP_Labs/Lab6/tests/test.cpp:129:1: note: in expansion of macro ‘TEST’
+  129 | TEST(CreatorTest, ElfCreator) {
+      | ^~~~
+/home/demetrio/MyCodesZZZZZ/OOP_Labs/Lab6/tests/test.cpp:165:6: error: redefinition of ‘testing::TestInfo* const CreatorTest_ElfCreator_Test::test_info_’
+  165 | TEST(CreatorTest, ElfCreator) {
+      |      ^~~~~~~~~~~
+./_deps/googletest-src/googletest/include/gtest/internal/gtest-internal.h:1518:3: note: in definition of macro ‘GTEST_TEST_CLASS_NAME_’
+ 1518 |   test_suite_name##_##test_name##_Test
+      |   ^~~~~~~~~~~~~~~
+./_deps/googletest-src/googletest/include/gtest/gtest.h:2170:3: note: in expansion of macro ‘GTEST_TEST_’
+ 2170 |   GTEST_TEST_(test_suite_name, test_name, ::testing::Test, \
+      |   ^~~~~~~~~~~
+./_deps/googletest-src/googletest/include/gtest/gtest.h:2176:42: note: in expansion of macro ‘GTEST_TEST’
+ 2176 | #define TEST(test_suite_name, test_name) GTEST_TEST(test_suite_name, test_name)
+      |                                          ^~~~~~~~~~
+/home/demetrio/MyCodesZZZZZ/OOP_Labs/Lab6/tests/test.cpp:165:1: note: in expansion of macro ‘TEST’
+  165 | TEST(CreatorTest, ElfCreator) {
+      | ^~~~
+/home/demetrio/MyCodesZZZZZ/OOP_Labs/Lab6/tests/test.cpp:129:6: note: ‘testing::TestInfo* const CreatorTest_ElfCreator_Test::test_info_’ previously declared here
+  129 | TEST(CreatorTest, ElfCreator) {
+      |      ^~~~~~~~~~~
+./_deps/googletest-src/googletest/include/gtest/internal/gtest-internal.h:1518:3: note: in definition of macro ‘GTEST_TEST_CLASS_NAME_’
+ 1518 |   test_suite_name##_##test_name##_Test
+      |   ^~~~~~~~~~~~~~~
+./_deps/googletest-src/googletest/include/gtest/gtest.h:2170:3: note: in expansion of macro ‘GTEST_TEST_’
+ 2170 |   GTEST_TEST_(test_suite_name, test_name, ::testing::Test, \
+      |   ^~~~~~~~~~~
+./_deps/googletest-src/googletest/include/gtest/gtest.h:2176:42: note: in expansion of macro ‘GTEST_TEST’
+ 2176 | #define TEST(test_suite_name, test_name) GTEST_TEST(test_suite_name, test_name)
+      |                                          ^~~~~~~~~~
+/home/demetrio/MyCodesZZZZZ/OOP_Labs/Lab6/tests/test.cpp:129:1: note: in expansion of macro ‘TEST’
+  129 | TEST(CreatorTest, ElfCreator) {
+      | ^~~~
+/home/demetrio/MyCodesZZZZZ/OOP_Labs/Lab6/tests/test.cpp:165:6: error: redefinition of ‘void CreatorTest_ElfCreator_Test::TestBody()’
+  165 | TEST(CreatorTest, ElfCreator) {
+      |      ^~~~~~~~~~~
+./_deps/googletest-src/googletest/include/gtest/internal/gtest-internal.h:1518:3: note: in definition of macro ‘GTEST_TEST_CLASS_NAME_’
+ 1518 |   test_suite_name##_##test_name##_Test
+      |   ^~~~~~~~~~~~~~~
+./_deps/googletest-src/googletest/include/gtest/gtest.h:2170:3: note: in expansion of macro ‘GTEST_TEST_’
+ 2170 |   GTEST_TEST_(test_suite_name, test_name, ::testing::Test, \
+      |   ^~~~~~~~~~~
+./_deps/googletest-src/googletest/include/gtest/gtest.h:2176:42: note: in expansion of macro ‘GTEST_TEST’
+ 2176 | #define TEST(test_suite_name, test_name) GTEST_TEST(test_suite_name, test_name)
+      |                                          ^~~~~~~~~~
+/home/demetrio/MyCodesZZZZZ/OOP_Labs/Lab6/tests/test.cpp:165:1: note: in expansion of macro ‘TEST’
+  165 | TEST(CreatorTest, ElfCreator) {
+      | ^~~~
+/home/demetrio/MyCodesZZZZZ/OOP_Labs/Lab6/tests/test.cpp:129:6: note: ‘virtual void CreatorTest_ElfCreator_Test::TestBody()’ previously defined here
+  129 | TEST(CreatorTest, ElfCreator) {
+      |      ^~~~~~~~~~~
+./_deps/googletest-src/googletest/include/gtest/internal/gtest-internal.h:1518:3: note: in definition of macro ‘GTEST_TEST_CLASS_NAME_’
+ 1518 |   test_suite_name##_##test_name##_Test
+      |   ^~~~~~~~~~~~~~~
+./_deps/googletest-src/googletest/include/gtest/gtest.h:2170:3: note: in expansion of macro ‘GTEST_TEST_’
+ 2170 |   GTEST_TEST_(test_suite_name, test_name, ::testing::Test, \
+      |   ^~~~~~~~~~~
+./_deps/googletest-src/googletest/include/gtest/gtest.h:2176:42: note: in expansion of macro ‘GTEST_TEST’
+ 2176 | #define TEST(test_suite_name, test_name) GTEST_TEST(test_suite_name, test_name)
+      |                                          ^~~~~~~~~~
+/home/demetrio/MyCodesZZZZZ/OOP_Labs/Lab6/tests/test.cpp:129:1: note: in expansion of macro ‘TEST’
+  129 | TEST(CreatorTest, ElfCreator) {
+      | ^~~~
+/home/demetrio/MyCodesZZZZZ/OOP_Labs/Lab6/tests/test.cpp:174:6: error: redefinition of ‘class CreatorTest_UniqueOwnership_Test’
+  174 | TEST(CreatorTest, UniqueOwnership) {
+      |      ^~~~~~~~~~~
+./_deps/googletest-src/googletest/include/gtest/internal/gtest-internal.h:1518:3: note: in definition of macro ‘GTEST_TEST_CLASS_NAME_’
+ 1518 |   test_suite_name##_##test_name##_Test
+      |   ^~~~~~~~~~~~~~~
+./_deps/googletest-src/googletest/include/gtest/gtest.h:2170:3: note: in expansion of macro ‘GTEST_TEST_’
+ 2170 |   GTEST_TEST_(test_suite_name, test_name, ::testing::Test, \
+      |   ^~~~~~~~~~~
+./_deps/googletest-src/googletest/include/gtest/gtest.h:2176:42: note: in expansion of macro ‘GTEST_TEST’
+ 2176 | #define TEST(test_suite_name, test_name) GTEST_TEST(test_suite_name, test_name)
+      |                                          ^~~~~~~~~~
+/home/demetrio/MyCodesZZZZZ/OOP_Labs/Lab6/tests/test.cpp:174:1: note: in expansion of macro ‘TEST’
+  174 | TEST(CreatorTest, UniqueOwnership) {
+      | ^~~~
+/home/demetrio/MyCodesZZZZZ/OOP_Labs/Lab6/tests/test.cpp:138:6: note: previous definition of ‘class CreatorTest_UniqueOwnership_Test’
+  138 | TEST(CreatorTest, UniqueOwnership) {
+      |      ^~~~~~~~~~~
+./_deps/googletest-src/googletest/include/gtest/internal/gtest-internal.h:1518:3: note: in definition of macro ‘GTEST_TEST_CLASS_NAME_’
+ 1518 |   test_suite_name##_##test_name##_Test
+      |   ^~~~~~~~~~~~~~~
+./_deps/googletest-src/googletest/include/gtest/gtest.h:2170:3: note: in expansion of macro ‘GTEST_TEST_’
+ 2170 |   GTEST_TEST_(test_suite_name, test_name, ::testing::Test, \
+      |   ^~~~~~~~~~~
+./_deps/googletest-src/googletest/include/gtest/gtest.h:2176:42: note: in expansion of macro ‘GTEST_TEST’
+ 2176 | #define TEST(test_suite_name, test_name) GTEST_TEST(test_suite_name, test_name)
+      |                                          ^~~~~~~~~~
+/home/demetrio/MyCodesZZZZZ/OOP_Labs/Lab6/tests/test.cpp:138:1: note: in expansion of macro ‘TEST’
+  138 | TEST(CreatorTest, UniqueOwnership) {
+      | ^~~~
+/home/demetrio/MyCodesZZZZZ/OOP_Labs/Lab6/tests/test.cpp:174:6: error: redefinition of ‘testing::TestInfo* const CreatorTest_UniqueOwnership_Test::test_info_’
+  174 | TEST(CreatorTest, UniqueOwnership) {
+      |      ^~~~~~~~~~~
+./_deps/googletest-src/googletest/include/gtest/internal/gtest-internal.h:1518:3: note: in definition of macro ‘GTEST_TEST_CLASS_NAME_’
+ 1518 |   test_suite_name##_##test_name##_Test
+      |   ^~~~~~~~~~~~~~~
+./_deps/googletest-src/googletest/include/gtest/gtest.h:2170:3: note: in expansion of macro ‘GTEST_TEST_’
+ 2170 |   GTEST_TEST_(test_suite_name, test_name, ::testing::Test, \
+      |   ^~~~~~~~~~~
+./_deps/googletest-src/googletest/include/gtest/gtest.h:2176:42: note: in expansion of macro ‘GTEST_TEST’
+ 2176 | #define TEST(test_suite_name, test_name) GTEST_TEST(test_suite_name, test_name)
+      |                                          ^~~~~~~~~~
+/home/demetrio/MyCodesZZZZZ/OOP_Labs/Lab6/tests/test.cpp:174:1: note: in expansion of macro ‘TEST’
+  174 | TEST(CreatorTest, UniqueOwnership) {
+      | ^~~~
+/home/demetrio/MyCodesZZZZZ/OOP_Labs/Lab6/tests/test.cpp:138:6: note: ‘testing::TestInfo* const CreatorTest_UniqueOwnership_Test::test_info_’ previously declared here
+  138 | TEST(CreatorTest, UniqueOwnership) {
+      |      ^~~~~~~~~~~
+./_deps/googletest-src/googletest/include/gtest/internal/gtest-internal.h:1518:3: note: in definition of macro ‘GTEST_TEST_CLASS_NAME_’
+ 1518 |   test_suite_name##_##test_name##_Test
+      |   ^~~~~~~~~~~~~~~
+./_deps/googletest-src/googletest/include/gtest/gtest.h:2170:3: note: in expansion of macro ‘GTEST_TEST_’
+ 2170 |   GTEST_TEST_(test_suite_name, test_name, ::testing::Test, \
+      |   ^~~~~~~~~~~
+./_deps/googletest-src/googletest/include/gtest/gtest.h:2176:42: note: in expansion of macro ‘GTEST_TEST’
+ 2176 | #define TEST(test_suite_name, test_name) GTEST_TEST(test_suite_name, test_name)
+      |                                          ^~~~~~~~~~
+/home/demetrio/MyCodesZZZZZ/OOP_Labs/Lab6/tests/test.cpp:138:1: note: in expansion of macro ‘TEST’
+  138 | TEST(CreatorTest, UniqueOwnership) {
+      | ^~~~
+/home/demetrio/MyCodesZZZZZ/OOP_Labs/Lab6/tests/test.cpp:174:6: error: redefinition of ‘void CreatorTest_UniqueOwnership_Test::TestBody()’
+  174 | TEST(CreatorTest, UniqueOwnership) {
+      |      ^~~~~~~~~~~
+./_deps/googletest-src/googletest/include/gtest/internal/gtest-internal.h:1518:3: note: in definition of macro ‘GTEST_TEST_CLASS_NAME_’
+ 1518 |   test_suite_name##_##test_name##_Test
+      |   ^~~~~~~~~~~~~~~
+./_deps/googletest-src/googletest/include/gtest/gtest.h:2170:3: note: in expansion of macro ‘GTEST_TEST_’
+ 2170 |   GTEST_TEST_(test_suite_name, test_name, ::testing::Test, \
+      |   ^~~~~~~~~~~
+./_deps/googletest-src/googletest/include/gtest/gtest.h:2176:42: note: in expansion of macro ‘GTEST_TEST’
+ 2176 | #define TEST(test_suite_name, test_name) GTEST_TEST(test_suite_name, test_name)
+      |                                          ^~~~~~~~~~
+/home/demetrio/MyCodesZZZZZ/OOP_Labs/Lab6/tests/test.cpp:174:1: note: in expansion of macro ‘TEST’
+  174 | TEST(CreatorTest, UniqueOwnership) {
+      | ^~~~
+/home/demetrio/MyCodesZZZZZ/OOP_Labs/Lab6/tests/test.cpp:138:6: note: ‘virtual void CreatorTest_UniqueOwnership_Test::TestBody()’ previously defined here
+  138 | TEST(CreatorTest, UniqueOwnership) {
+      |      ^~~~~~~~~~~
+./_deps/googletest-src/googletest/include/gtest/internal/gtest-internal.h:1518:3: note: in definition of macro ‘GTEST_TEST_CLASS_NAME_’
+ 1518 |   test_suite_name##_##test_name##_Test
+      |   ^~~~~~~~~~~~~~~
+./_deps/googletest-src/googletest/include/gtest/gtest.h:2170:3: note: in expansion of macro ‘GTEST_TEST_’
+ 2170 |   GTEST_TEST_(test_suite_name, test_name, ::testing::Test, \
+      |   ^~~~~~~~~~~
+./_deps/googletest-src/googletest/include/gtest/gtest.h:2176:42: note: in expansion of macro ‘GTEST_TEST’
+ 2176 | #define TEST(test_suite_name, test_name) GTEST_TEST(test_suite_name, test_name)
+      |                                          ^~~~~~~~~~
+/home/demetrio/MyCodesZZZZZ/OOP_Labs/Lab6/tests/test.cpp:138:1: note: in expansion of macro ‘TEST’
+  138 | TEST(CreatorTest, UniqueOwnership) {
+      | ^~~~

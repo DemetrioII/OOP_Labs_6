@@ -1,0 +1,2 @@
+/usr/bin/ar qc libbattle_lib.a CMakeFiles/battle_lib.dir/src/AttackVisitor.cpp.o CMakeFiles/battle_lib.dir/src/Board.cpp.o CMakeFiles/battle_lib.dir/src/NPC.cpp.o
+/usr/bin/ranlib libbattle_lib.a

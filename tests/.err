@@ -1,0 +1,4 @@
+test.cpp:1:10: fatal error: gtest/gtest.h: Нет такого файла или каталога
+    1 | #include <gtest/gtest.h>
+      |          ^~~~~~~~~~~~~~~
+compilation terminated.

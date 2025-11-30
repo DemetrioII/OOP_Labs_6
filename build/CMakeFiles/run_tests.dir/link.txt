@@ -1,0 +1,1 @@
+/usr/bin/c++ CMakeFiles/run_tests.dir/tests/test.cpp.o -o run_tests  libbattle_lib.a lib/libgtest.a lib/libgtest_main.a lib/libgtest.a 
